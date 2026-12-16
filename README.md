@@ -4,7 +4,17 @@ A responsive personal portfolio website showcasing Cloud, DevOps, Kubernetes, Te
 
 ## Project Preview
 
+### Hero / Homepage
 ![Portfolio Homepage](docs/screenshots/homepage.png)
+
+### Skills Section
+![Portfolio Skills](docs/screenshots/skills.png)
+
+### Projects Section
+![Portfolio Projects](docs/screenshots/projects.png)
+
+### Contact Section
+![Portfolio Contact](docs/screenshots/contact.png)
 
 ## Features
 
@@ -49,3 +59,4 @@ Then open `http://localhost:8080` in your browser.
 
 - Add a contact form backend integration (e.g., Formspree or serverless function).
 - Add automated Lighthouse CI checks in GitHub Actions.
+
